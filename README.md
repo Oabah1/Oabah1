@@ -2,7 +2,7 @@
 # Hi, I'm Okoh Innocent Abah 👋
 
 ### AI-Native Engineer in Training | Python Developer | Electrical & Electronic Engineering
-
+🌐 **My Portfolio:** [Visit My Portfolio](https://oabah1.github.io/okoh-innocent-abah-portfolio/)
 I'm an engineering professional transitioning into AI and software engineering, passionate about building practical technology solutions that solve real-world problems.
 
 Currently developing my skills in AI Engineering, Python programming, software development, and AI-assisted engineering workflows through continuous learning and hands-on projects.
