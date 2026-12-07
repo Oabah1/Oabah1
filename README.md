@@ -1,5 +1,5 @@
 
-# Hi, I'm Okoh Abah 👋
+# Hi, I'm Okoh Innocent Abah 👋
 
 ### AI-Native Engineer in Training | Python Developer | Electrical & Electronic Engineering
 
